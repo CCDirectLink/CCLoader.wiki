@@ -9,3 +9,6 @@ Links:
 * Nwjs: http://nwjs.io/
 * WinRAR: http://www.win-rar.com/download.html
 * CCLoader (direct Link): https://github.com/2767mr/CCLoader/archive/master.zip
+
+## Installing mods
+[How to install mods](https://github.com/CCDirectLink/CCLoader/wiki/Install-mods)
