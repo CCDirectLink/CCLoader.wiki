@@ -1,3 +1,6 @@
+> Note: <br>
+> Deprecated as of CrossCode V0.9.2
+
 1. Download CrossCode, Nwjs, WinRAR, CCLoader.
 2. Create a new Folder and extract Nwjs.
 3. Rename CrossCode.exe to CrossCode.zip and extract it into the same folder using WinRAR (don't forget to change it back to CrossCode.exe afterwards).
