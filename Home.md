@@ -15,7 +15,3 @@ Definitions:
 * `cc.ig.playerInstance` (`function`):<br>Retrives the current player instance.
 * `cc.sc` (`object`):<br>An object containing some vars. Not referencing `window.sc`.
 * `cc.sc.playerModelInstance` (`object`):<br>The Playermodel.
-
-
-# How to make a mod
-Create a new folder named after your mod in the mods folder and add a mod.js as your main js-file. After that you can start modding!
