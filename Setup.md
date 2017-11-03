@@ -6,7 +6,7 @@
 
 Links:
 * CrossCode: http://store.steampowered.com/app/368340/
-* CCLoader (direct Link): https://github.com/2767mr/CCLoader/archive/master.zip
+* CCLoader (direct Link): https://github.com/CCDirectLink/CCLoader/archive/master.zip
 
 ## Installing mods
 [How to install mods](https://github.com/CCDirectLink/CCLoader/wiki/Install-mods)
