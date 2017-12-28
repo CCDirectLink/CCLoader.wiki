@@ -1,12 +1,12 @@
 ### Basics
 For a mod to be recognized, it needs to be stored in a folder. 
 
-### Folder Structure
+# Folder Structure
 
-# Folder Naming
+### Folder Naming
 This is conventionally the name of the mod lowercased with spaces replaced with dashes. 
 
-# Folder Contents
+### Folder Contents
 The bare minimum is a configuration file and JavaScript file.
 
 ### Creating the configuration file
