@@ -9,7 +9,8 @@ This is conventionally the name of the mod lowercased and spaces replaced with d
 ### Folder Contents
 The bare minimum is a configuration file and JavaScript file.
 
-### Creating the configuration file
+
+# Configuration file
 The file must be named package.json and formatted as valid JSON data.
 
 Example:
