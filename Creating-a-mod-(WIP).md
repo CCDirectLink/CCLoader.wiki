@@ -30,4 +30,5 @@ Example:
 NOTE: There is no expressed limit, but it is recommend to keep names shorter than 20 characters. 
 * table - the list of definitions the mod depends on. 
 * description - A brief description about the mod.
+
 NOTE: There is no expressed limit of characters, but the shorter the better. 
