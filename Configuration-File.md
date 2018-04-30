@@ -1,4 +1,4 @@
-The file must be named `package.json` and formatted as valid JSON data.
+The file must be named `package.json` and formatted as valid JSON data. All keys are optional.
 
 ## File Structure
 ```js
@@ -9,9 +9,8 @@ The file must be named `package.json` and formatted as valid JSON data.
      "description" : "This is my first mod"
 }
 ```
-### Required keys
+### Keys
 * main - a path to the JavaScript file to be executed when your mod is ran.
-### optional keys
 * name - A string representing the name of your mod. If none is specified, then the folder name is used instead. 
 
    NOTE: There is no expressed limit, but it is recommend to keep names shorter than 20 characters. 
