@@ -16,7 +16,7 @@ Create a folder with the following files:
 - `mod.js` - This file will contain the core code of your mod.
 - `package.json` - This file contains configuration data of your mod.
 
-# Configuration File
+## Configuration File
 
 After you have successfully created your mod folder and files it's time to configure your mod so it loads.
 
@@ -33,7 +33,7 @@ Open `package.json` paste the code below into the file.
 
 More information about the configuration file can be found in [confguration file](https://github.com/CCDirectLink/CCLoader/wiki/Configuration-File) page.
 
-# Your Mod Code
+## Your Mod Code
 
 You are almost done with your first mod, copy the code below and save it into `mod.js`.
 
