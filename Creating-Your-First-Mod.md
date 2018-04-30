@@ -45,4 +45,5 @@ if(!cc) {
 alert('Hello CC! This is my first mod!');
 ```
 
-Now it is time to see if your mod works. Launch CrossCode, congratulations you just wrote your first mod!
+Now it is time to see if your mod works. Launch CrossCode.
+Congratulations you just wrote your first mod!
