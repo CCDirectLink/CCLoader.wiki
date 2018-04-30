@@ -1,4 +1,3 @@
-# Requirements
 The file must be named `package.json` and formatted as valid JSON data.
 
 ## File Structure
