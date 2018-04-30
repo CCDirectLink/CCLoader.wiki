@@ -31,10 +31,18 @@ Open `package.json` paste the code below into the file.
 }
 ```
 
-More information about the configuration file can be found in [Confguration File](https://github.com/CCDirectLink/CCLoader/wiki/Configuration-File) page.
+More information about the configuration file can be found in [confguration file](https://github.com/CCDirectLink/CCLoader/wiki/Configuration-File) page.
 
 # Your Mod Code
 
 You are almost done with your first mod, copy the code below and save it into `mod.js`.
+
+```js
+if(!cc) {
+    throw "CCLoader is required for this mod.";
+}
+
+alert('Hello CC! This is my first mod!');
+```
 
 Now it is time to see if your mod works. Launch CrossCode, congratulations you just wrote your first mod!
