@@ -1,4 +1,4 @@
-# Getting Started
+## Getting Started
 
 Before you can write your first mod you will need to go trough a few steps.
 
