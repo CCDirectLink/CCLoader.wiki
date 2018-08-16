@@ -6,7 +6,10 @@ The file must be named `package.json` and formatted as valid JSON data. All keys
      "main" : "mod.js",
      "name" : "First Mod",
      "table" : "definitions.db",
-     "description" : "This is my first mod"
+     "description" : "This is my first mod",
+     "dependencies": {
+          "Simplify": "^0.1.0"
+     }
 }
 ```
 ### Keys
@@ -18,3 +21,4 @@ The file must be named `package.json` and formatted as valid JSON data. All keys
 * description - A brief description about the mod.
 
    NOTE: There is no expressed limit of characters, but the shorter the better. 
+* dependencies - A list of dependencies including other mods, `ccloader` and `crosscode`. See [semver.org](https://semver.org/) for more information
