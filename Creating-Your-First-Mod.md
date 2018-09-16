@@ -26,7 +26,6 @@ Open `package.json` paste the code below into the file.
 {
      "main" : "mod.js",
      "name" : "First Mod",
-     "table" : "definitions.db",
      "description" : "This is my first mod"
 }
 ```
