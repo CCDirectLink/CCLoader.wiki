@@ -6,4 +6,4 @@
 
 ### Mod Developmenet
 &emsp; [Basics](https://github.com/CCDirectLink/CCLoader/wiki/Creating-Your-First-Mod)<br>
-&emsp; [Documentation](https://github.com/CCDirectLink/CCLoader/wiki/Mod-Documentation)<hr>
+&emsp; [Documentation](https://github.com/CCDirectLink/CCLoader/wiki/Mod-Documentation)
