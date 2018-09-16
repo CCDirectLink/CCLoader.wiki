@@ -5,7 +5,7 @@
 ![Folder Content Example](https://cdn.discordapp.com/attachments/381921105058988034/490934522687389708/unknown.png)<br><br>
 
 # package.json
-* This file must exist or your mod will not load
+**This file must exist or your mod will not load**
 ```js
 {
     // Recommend
