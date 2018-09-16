@@ -11,32 +11,33 @@
     // Recommend
     "name" : "Cool Mod Name",
     "description" : "Does cool stuff",
-
-    // where the source of the mod
     "main" : "mod.js",
     
     // Optional
     "table" : "definitions.db",
-    "version" : "1.0.0",// mod version
- 
-    // what the mod depends on
-    // NOTE: The mod will not run if
-    // any of the dependencies checks fail
+    "version" : "1.0.0",
+
     "dependencies" : {
         // example key values
 
         // built-in 
         "ccloader" : ">= 1.0.0",
         "crosscode" : ">= 0.9.5"
-         
-         // You can specify other mods by typing their name as the key 
-         // and the version requirement as the string value 
      },
-     
-     // TODO: Research
      "assets" : []
 }
 ```
+### Keys
+* name - A string representing the name of your mod. If none is specified, then the folder name is used instead. 
+* description - A brief description about the mod.
+* main - a path to the JavaScript file to be executed when your mod is ran.
+   NOTE: There is no expressed limit, but it is recommend to keep names shorter than 20 characters. 
+* table - the list of definitions the mod depends on. 
+
+
+   NOTE: There is no expressed limit of characters, but the shorter the better.
+   NOTE: If any of the dependency checks fail then the mod will not load.
+* dependencies - A list of dependencies including other mods, `ccloader` and `crosscode`. See [semver.org](https://semver.org/) for more information
 
 
 
