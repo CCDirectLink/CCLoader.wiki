@@ -6,5 +6,5 @@
 &emsp;[Getting Started](https://github.com/CCDirectLink/CCLoader/wiki/Creating-Your-First-Mod)<br>
 
 ## Documentation
-&emsp;[Mod Framework](https://github.com/CCDirectLink/CCLoader/wiki/Mod-Documentation)<br>
+&emsp;[Mod Framework](https://github.com/CCDirectLink/CCLoader/wiki/Mod-Framework)<br>
 &emsp;[CCLoader API](#)
