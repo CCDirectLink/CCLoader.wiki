@@ -30,7 +30,7 @@ Open `package.json` paste the code below into the file.
 }
 ```
 
-More information about the configuration file can be found in [configuration file](https://github.com/CCDirectLink/CCLoader/wiki/Mod-Documentation#packagejson) page.
+More information about the configuration file can be found in [configuration file](https://github.com/CCDirectLink/CCLoader/wiki/Mod-Framework#packagejson) page.
 
 ## Your Mod Code
 
