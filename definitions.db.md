@@ -46,16 +46,16 @@
     * `value`:
       * The value `name`is matched against
     * `type`:
-      * Either `dynamic` or not existant
+      * Either `dynamic` or not existent
       * Defines if value depends on other definitions
       
 ## Adding you own definition
 
-Adding you own definition is not easy and requires some knowledge of programming and Javascript ASTs (Abstract Syntax Trees). If you still want to do it you can follow these steps:
+Adding you own definition is not easy and requires some knowledge of programming and Javascript ASTs. If you still want to do it you can follow these steps:
 1. Find your definition in CC's source code
-    * For example if you want to add `cc.ig.events`to the defintions you have find `ig.pa` (v0.9.5-5)
+    * For example if you want to add `cc.ig.events`to the definitions you have find `ig.pa` (v0.9.5-5)
 2. Look for unique non-obfuscated codes/values/strings nearby or in the same block
-    * You can easily recognice non-obfuscated values by they meaningfulnes (aGh is not, SET_TELEPORT_TIME is)
+    * You can easily recognize non-obfuscated values by they meaningful(aGh is not, SET_TELEPORT_TIME is)
     * Strings are always non-obfuscated
     * You can use `CTRL + f` to check their uniqueness
     * In this example I chose `CHANGE_PLAYER_HP`
