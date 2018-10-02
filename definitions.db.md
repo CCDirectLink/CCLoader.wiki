@@ -1,5 +1,9 @@
 ## Definition layout
-
+The file is broken down into two different sections: `entries` and `tree`.
+### Entries
+This is a JSON object.<br>
+The keys are the same as the object/var you are referencing.<br>
+The value is in the format of:<br>
 * `type`:
   * `object`: 
     * contains other definitions
