@@ -8,5 +8,5 @@
 ## Documentation
 &emsp;[Mod Framework](https://github.com/CCDirectLink/CCLoader/wiki/Mod-Framework)<br>
 &emsp;[Definitions File](https://github.com/CCDirectLink/CCLoader/wiki/definitions.db)<br>
-&emsp;[Definitions](https://github.com/CCDirectLink/CCLoader/wiki/definitions.db)<br>
+&emsp;[Definitions](https://github.com/CCDirectLink/CCLoader/wiki/Definitions)<br>
 &emsp;[CCLoader API](https://github.com/CCDirectLink/CCLoader/wiki/CCLoader-API)
