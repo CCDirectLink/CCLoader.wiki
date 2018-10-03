@@ -51,7 +51,7 @@ So instead of using string operations it relies on compiler theory.
 
 ### A very short introduction to compilers
 
-Every compilation starts with code stored as text. It has not been analized or processed yet.
+Every compilation starts with code stored as text. It has not been analysed or processed yet.
 
 In the first step the raw text is converted into words and symbols, the so-called tokens. Inside these tokens, their position in the code is also stored for improved error handling.
 
@@ -64,7 +64,7 @@ is turned into
 "console", ".", "log", "(", "\"Test abc\"", ")", ";"
 ```
 
-Then each token is analized in order to have a basic descriptions of its content. For example, a string will be tagged as `Literal`.
+Then each token is analysed in order to have a basic descriptions of its content. For example, a string will be tagged as `Literal`.
 
 After that, the compiler now tries to connect the tokens to each other in order to understand what they mean. This is done by generating an AST, an Abstract Syntax Tree, which has a single root node which can be executed.
 
