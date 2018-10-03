@@ -1,5 +1,3 @@
-# Definitions
-
 On this page the workings of definitions are explained. This starts by explaining how it works and ends with a description on how to add them yourself
 
 ## How it works
