@@ -1,6 +1,6 @@
 # Setup
 &emsp;[Install CCLoader](https://github.com/CCDirectLink/CCLoader/wiki/Installing-CCLoader)<br>
-&emsp;[Install Mod](https://github.com/CCDirectLink/CCLoader/wiki/Install-mods)<hr>
+&emsp;[Install Mods](https://github.com/CCDirectLink/CCLoader/wiki/Install-mods)<hr>
 
 # Mod Development
 &emsp;[Getting Started](https://github.com/CCDirectLink/CCLoader/wiki/Creating-Your-First-Mod)<br>
