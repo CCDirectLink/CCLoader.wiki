@@ -1,5 +1,11 @@
-NOTE: In order to install CCLoader you need to [upgrade your NW.js](https://steamcommunity.com/games/368340/announcements/detail/1688177728636207103)
+NOTE: In order to install CCLoader you need to [upgrade your NW.js](https://steamcommunity.com/games/368340/announcements/detail/1688177728636207103)<br>
+<br>
+Video Version:<br>
+https://www.youtube.com/watch?v=kY3_C2D2gDA
 
+***
+
+Text version:
 1. Download the Zip File
 ![Download Zip](https://cdn.discordapp.com/attachments/381921105058988034/490948798554701824/unknown.png)
 2. Extract the zip
