@@ -10,3 +10,4 @@
 &emsp;[Definitions File](https://github.com/CCDirectLink/CCLoader/wiki/definitions.db)<br>
 &emsp;[Definitions](https://github.com/CCDirectLink/CCLoader/wiki/Definitions)<br>
 &emsp;[CCLoader API](https://github.com/CCDirectLink/CCLoader/wiki/CCLoader-API)
+&emsp;[CC Code Doc](https://github.com/CCDirectLink/CCLoader/wiki/CC-Code---CCloader-Documentation)
