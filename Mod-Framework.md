@@ -17,7 +17,7 @@
     "table" : "definitions.db",
     "version" : "1.0.0",
 
-    "dependencies" : {
+    "ccmodDependencies" : {
         // example key values
 
         // built-in 
