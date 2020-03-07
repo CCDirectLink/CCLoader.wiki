@@ -53,7 +53,7 @@ The value is in the format of:<br>
       * Either `dynamic` or not existent
       * Defines if value depends on other definitions
       
-## Adding you own definition
+## Adding your own definition
 
 Adding you own definition is not easy and requires some knowledge of programming and Javascript ASTs. If you still want to do it you can follow these steps:
 1. Find your definition in CC's source code
