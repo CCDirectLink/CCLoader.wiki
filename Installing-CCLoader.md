@@ -1,5 +1,3 @@
-NOTE: In order to install CCLoader you need to [upgrade your NW.js](https://steamcommunity.com/games/368340/announcements/detail/1688177728636207103)<br>
-<br>
 Video Version:<br>
 https://www.youtube.com/watch?v=kY3_C2D2gDA
 
