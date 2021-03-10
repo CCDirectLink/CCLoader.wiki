@@ -26,7 +26,7 @@
         "crosscode": "^1.1.0"
      },
 
-     // Not recommeded for beginners
+     // Not recommended for beginners
      "assets": []
 }
 ```
