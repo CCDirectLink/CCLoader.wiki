@@ -1,4 +1,4 @@
-# `ccmod.json` (WIP - dev branch)
+# `ccmod.json`
 
 The `ccmod.json` file is located in the root directory of a mod and defines mod metadata and how a mod is loaded. It is an alternative to `package.json`. **If both exist then `ccmod.json` will be picked.**
 
