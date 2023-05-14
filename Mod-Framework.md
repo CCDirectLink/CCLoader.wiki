@@ -41,7 +41,9 @@
 
    NOTE: There is no expressed limit of characters, but the shorter the better.
    NOTE: If any of the dependency checks fail then the mod will not load.
-* dependencies - A list of dependencies including other mods, `ccloader` and `crosscode`.<br>See [semver.org](https://semver.org/) for more information
+* dependencies - A list of dependencies including other mods, `ccloader` and `crosscode`.
+
+* version - <br>See [semver.org](https://semver.org/) for more information
 
 
 
