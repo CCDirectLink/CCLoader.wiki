@@ -43,7 +43,7 @@
    NOTE: If any of the dependency checks fail then the mod will not load.
 * ccmodDependencies - A list of dependencies including other mods `ccloader` and `crosscode` or vanilla DLC `post-game`, `manlea`, `ninja-skin`, `fish-gear`, `flying-hedgehag`, `scorpion-robo`, `snowman-tank`
 
-* version - <See [semver.org](https://semver.org/) for more information
+* version - See [semver.org](https://semver.org/) for more information
 
 
 
